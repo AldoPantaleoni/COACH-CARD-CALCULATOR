@@ -1,0 +1,13 @@
+{
+  "name": "artistic-swimming-coach-card-beta",
+  "version": "1.0.0-beta.1",
+  "private": true,
+  "description": "Standalone Coach Card beta with local browser data and offline support",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node preview.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

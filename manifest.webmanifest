@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Artistic Swimming Coach Card",
+  "short_name": "Coach Card",
+  "description": "Local coach cards for artistic swimming",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e7e8ea",
+  "theme_color": "#e7e8ea",
+  "lang": "en",
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

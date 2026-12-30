@@ -1,0 +1,20 @@
+# Publish only the source files of this beta, never local projects or build output.
+*
+!.gitignore
+!README.md
+!package.json
+!index.html
+!pwa.js
+!sw.js
+!manifest.webmanifest
+!build.mjs
+!preview.mjs
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
+!icons/
+!icons/icon-180.png
+!icons/icon-192.png
+!icons/icon-512.png
+!tests/
+!tests/*.test.mjs
